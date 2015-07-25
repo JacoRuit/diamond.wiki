@@ -15,17 +15,22 @@ Making a model is easy. Just extend the `diamond.models.Model` class and make su
     create_model(diamond, User)
 
 # Static model methods
-`User.get(pk)`
+    User.get(pk)
+
 Gets an user by the primary key (id in our case).
 
-`User.edit(pk, name="new name", rank = 1, ..)`
+
+    User.edit(pk, name="new name", rank = 1, ..)
+
 Edit an user by handing over a primary key (id) and keyword arguments containing the new values of fields.
 
 # Model methods
-`user.__init__(name = ..., ..)`
+    User.__init__(name = ..., ..) 
+
 Initializes a new model. 
 
-`user.save()`
+
+    user.save()
 Saves the model. Updates the fields in the database if the user already exists, otherwise creates an user in the database.
 
 
